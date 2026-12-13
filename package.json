@@ -12,7 +12,8 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "dist": "electron-vite build && electron-builder --mac dmg zip --arm64",
-    "docs": "electron scripts/build-docs.mjs"
+    "docs": "electron scripts/build-docs.mjs",
+    "icon": "electron scripts/build-icon.mjs"
   },
   "devDependencies": {
     "@monaco-editor/react": "^4.7.0",
@@ -35,7 +36,8 @@
     "appId": "io.github.samuel-mendes-monteiro.vhdlsim",
     "productName": "VHDL Sim",
     "directories": {
-      "output": "dist"
+      "output": "dist",
+      "buildResources": "build"
     },
     "files": [
       "out/**/*",
@@ -43,6 +45,7 @@
     ],
     "mac": {
       "category": "public.app-category.developer-tools",
+      "icon": "build/icon.icns",
       "target": [
         "dmg",
         "zip"
