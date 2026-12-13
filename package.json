@@ -3,6 +3,16 @@
   "productName": "VHDL Sim",
   "version": "0.1.1",
   "description": "Editor, compilador e visualizador de formas de onda VHDL estilo ModelSim para macOS (backend GHDL)",
+  "author": "Samuel Mendes Monteiro",
+  "license": "MIT",
+  "homepage": "https://github.com/samuel-mendes-monteiro/modelSim-for-macos#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samuel-mendes-monteiro/modelSim-for-macos.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samuel-mendes-monteiro/modelSim-for-macos/issues"
+  },
   "main": "out/main/index.js",
   "private": true,
   "scripts": {

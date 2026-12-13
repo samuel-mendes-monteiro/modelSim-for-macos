@@ -195,3 +195,11 @@ tests/          testes por camada + regras de arquitetura
 Observações:
 - Os arquivos de compilação ficam em `<projeto>/.vhdlsim/` e podem ser apagados a qualquer momento.
 - A configuração salva da onda fica em `<projeto>/.vhdlsim/session-<top>.json`.
+
+---
+
+## Licença
+
+Distribuído sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE).
+
+O [GHDL](https://github.com/ghdl/ghdl) não faz parte deste repositório nem do instalador: ele é instalado à parte e tem a sua própria licença (GPL-2.0).
