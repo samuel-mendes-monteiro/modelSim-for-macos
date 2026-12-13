@@ -11,9 +11,9 @@ Por baixo, a simulação é feita pelo [GHDL](https://github.com/ghdl/ghdl), um 
 
 ### 1. Baixar o aplicativo
 
-1. Abra a página **[Releases](https://github.com/samuel-mendes-monteiro/modelSim-for-macos/releases)** do repositório.
-2. Baixe o arquivo **`VHDL-Sim-<versão>-arm64.dmg`**.
-3. Abra o `.dmg` e arraste o **VHDL Sim** para a pasta **Aplicativos**.
+1. Baixe o instalador da versão atual: **[VHDL-Sim-0.1.1-arm64.dmg](https://github.com/samuel-mendes-monteiro/modelSim-for-macos/releases/download/v0.1.1/VHDL-Sim-0.1.1-arm64.dmg)**.
+   Outras versões ficam na página **[Releases](https://github.com/samuel-mendes-monteiro/modelSim-for-macos/releases)**.
+2. Abra o `.dmg` e arraste o **VHDL Sim** para a pasta **Aplicativos**.
 
 > Só funciona em Macs com Apple Silicon (M1 ou mais novo). Macs com Intel não são suportados.
 
