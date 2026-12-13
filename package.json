@@ -1,7 +1,7 @@
 {
   "name": "vhdl-sim",
   "productName": "VHDL Sim",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Editor, compilador e visualizador de formas de onda VHDL estilo ModelSim para macOS (backend GHDL)",
   "main": "out/main/index.js",
   "private": true,
